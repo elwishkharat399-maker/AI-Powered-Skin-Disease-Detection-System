@@ -4,8 +4,6 @@
 
 A two-stage deep learning pipeline for **preliminary melanoma screening** from skin-lesion images. An EfficientNet-B0 *suitability gate* first checks whether the uploaded image is appropriate. Only suitable images reach the EfficientNet-B0 *melanoma classifier*, which returns a benign/malignant outcome, the model probability and a **Grad-CAM** visual explanation. Everything is served through a **FastAPI** backend and a **React + Vite** web interface.
 
-> **Capstone Project Review 3 — Team "The Thinkers"**
-> B.Tech CSE (AI & ML), Karnavati University, Gandhinagar — Academic Year 2026–27
 
 > ⚠️ **Medical disclaimer.** This is an academic prototype for AI-assisted *screening* only. It is **not** a medical device and does **not** provide a clinical diagnosis. A "malignant" output is a potentially concerning result that needs professional evaluation, and a "benign" output does not rule out melanoma. Always consult a qualified dermatologist.
 
@@ -25,7 +23,6 @@ A two-stage deep learning pipeline for **preliminary melanoma screening** from s
 - [API Reference](#api-reference)
 - [Limitations](#limitations)
 - [Roadmap](#roadmap)
-- [Team](#team)
 
 ---
 
