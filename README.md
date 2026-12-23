@@ -258,20 +258,6 @@ Open `http://localhost:5173`. The frontend calls `http://localhost:8001` by defa
 - Complete the technical report and reproducible setup notes
 - Prepare the final demonstration
 
-## Team
-
-**Team "The Thinkers"** — Karnavati University, Dept. of Computer Science & Engineering
-
-| Name | Enrollment No. |
-|---|---|
-| Acharya Dhruv Omprakashbhai (Team Leader) | 202307020005 |
-| Kushal Vyas | 202307020165 |
-| Elvis | 202307020040 |
-| Deep Gadhiya | 202307020164 |
-| Digant Patel | 202307020076 |
-
-**Project Guide:** Anjali Yadav
-
 ---
 
 *For academic and research use only. Not for clinical decision-making.*
