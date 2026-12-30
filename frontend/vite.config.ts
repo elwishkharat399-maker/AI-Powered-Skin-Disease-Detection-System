@@ -6,6 +6,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    base: '/AI-Powered-Skin-Disease-Detection-System/',
   ],
   server: {
     port: 5173,
