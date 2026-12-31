@@ -126,6 +126,9 @@ app = FastAPI(
     title="Melanoma AI API",
     description="AI-assisted melanoma screening API",
     version="1.0.0",
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json"
 )
 
 app.add_middleware(
